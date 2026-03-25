@@ -1,4 +1,6 @@
 This is a Kotlin Multiplatform project targeting Android, iOS, Web.
+## User Interface
+<img width="1861" height="1008" alt="Screenshot 2026-03-25 175229" src="https://github.com/user-attachments/assets/b65b3a4d-7e39-4e02-9485-7037c20ee840" />
 
 * [/composeApp](./composeApp/src) is for code that will be shared across your Compose Multiplatform applications.
   It contains several subfolders:
